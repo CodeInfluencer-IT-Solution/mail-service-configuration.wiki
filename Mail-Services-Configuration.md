@@ -1,4 +1,3 @@
-# Mail Services Configuration
 ## G Suite
 Syncing via oAuth is not possible.
 
